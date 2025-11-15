@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Henny+Penny&family=Mouse+Memoirs&display=swap');
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+font-family: 'Fredoka', sans-serif;
+background-color: #f4d03f;
+color: #3e2723;
+}
+
+.top-bar{
+background-color: #f4d03f;
+padding: 20px 30px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.logo-container{
+display: flex;
+align-items: center;
+}
+
+.title-container{
+flex: 1;
+display: flex;
+justify-content: center;
+}
+
+.logo{
+width: 70px;
+height: 70px;
+background-color: #26c6da;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+overflow: hidden;
+border: 4px solid #00838f;
+}
+
+.logo img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+h1{
+font-family: 'Mouse Memoirs', sans-serif;
+font-size: 48px;
+color: #3e2723;
+font-weight: 400;
+text-align: center;
+}
+
+.tagline{
+font-family: 'Henny Penny', cursive;
+font-size: 14px;
+color: #3e2723;
+}
+
+.nav-buttons{
+background-color: #d4af37;
+display: flex;
+gap: 15px;
+padding: 12px 20px;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+.nav-button{
+background-color: #3e2723;
+color: #f5f5dc;
+border: none;
+padding: 10px 24px;
+font-family: 'Fredoka', sans-serif;
+font-size: 13px;
+font-weight: 500;
+cursor: pointer;
+border-radius: 4px;
+transition: all 0.3s ease;
+}
+
+.nav-button:hover{
+background-color: #f5f5dc;
+color: #3e2723;
+}
+
+.main-container{
+display: flex;
+gap: 25px;
+padding: 25px;
+max-width: 1400px;
+margin: 0 auto;
+}
+
+.sidebar{
+background-color: #f5f5dc;
+border: 4px solid #3e2723;
+border-radius: 15px;
+padding: 25px 20px;
+width: 160px;
+flex-shrink: 0;
+height: fit-content;
+margin-top: 350px;
+}
+
+.sidebar-image{
+width: 110px;
+height: 110px;
+border-radius: 50%;
+object-fit: cover;
+margin: 0 auto 15px;
+display: block;
+}
+
+.sidebar-title{
+font-family: 'Henny Penny', cursive;
+font-size: 16px;
+color: #3e2723;
+margin-bottom: 10px;
+text-align: center;
+}
+
+.sidebar-text{
+font-family: 'Fredoka', sans-serif;
+font-size: 12px;
+color: #3e2723;
+line-height: 1.5;
+text-align: center;
+margin-top: 6px;
+}
+
+.content-section{
+flex: 1;
+}
+
+.section-title{
+font-family: 'Henny Penny', cursive;
+font-size: 24px;
+text-align: center;
+color: #1565c0;
+margin-bottom: 25px;
+}
+
+.cards-container{
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 20px;
+}
+
+.card{
+background-color: #f5f5dc;
+border: 4px solid #3e2723;
+border-radius: 15px;
+padding: 25px 20px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.card-title{
+font-family: 'Henny Penny', cursive;
+font-size: 20px;
+color: #3e2723;
+margin-bottom: 15px;
+}
+
+.card-image{
+width: 120px;
+height: 120px;
+border-radius: 50%;
+object-fit: cover;
+margin-bottom: 15px;
+}
+
+.card-subtitle{
+font-family: 'Fredoka', sans-serif;
+font-size: 11px;
+font-style: italic;
+color: #5d4037;
+margin-bottom: 12px;
+text-align: center;
+}
+
+.card-list{
+font-family: 'Fredoka', sans-serif;
+font-size: 12px;
+color: #3e2723;
+line-height: 1.6;
+list-style-position: inside;
+width: 100%;
+}
+
+.card-list li{
+margin-bottom: 5px;
+}
+
+.bottom-bar{
+background-color: #3e2723;
+padding: 20px;
+display: flex;
+justify-content: center;
+gap: 50px;
+margin-top: 0;
+}
+
+.bottom-button{
+background-color: transparent;
+color: #f5f5dc;
+border: 2px solid #f5f5dc;
+padding: 10px 30px;
+font-family: 'Fredoka', sans-serif;
+font-size: 15px;
+font-weight: 600;
+cursor: pointer;
+border-radius: 4px;
+transition: all 0.3s ease;
+}
+
+.bottom-button:hover{
+background-color: #f5f5dc;
+color: #3e2723;
+}
+
+@media (max-width: 968px){
+.main-container{
+flex-direction: column;
+}
+.sidebar{
+width: 100%;
+max-width: 300px;
+margin: 0 auto;
+}
+.cards-container{
+grid-template-columns: 1fr;
+}
+}
+
+@media (max-width: 768px){
+.top-bar{
+flex-direction: column;
+gap: 10px;
+text-align: center;
+}
+h1{
+font-size: 36px;
+}
+}
